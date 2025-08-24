@@ -39,15 +39,15 @@ INSERT INTO "MedicalHistories" ("recordDate", notes, treatment, "PatientId", "cr
 VALUES
 ('2025-01-10', 'Diagnosed with hypertension', 'Prescribed medication', 1, NOW(), NOW());
 
--- Link Medical History with Disease
-INSERT INTO "MedicalHistoryDiseases" ("MedicalHistoryId", "DiseaseId", "createdAt", "updatedAt")
-VALUES
-(1, 1, NOW(), NOW());
+-- -- Link Medical History with Disease
+-- INSERT INTO "MedicalHistoryDiseases" ("MedicalHistoryId", "DiseaseId", "createdAt", "updatedAt")
+-- VALUES
+-- (1, 1, NOW(), NOW());
 
--- Link Medical History with Symptom
-INSERT INTO "MedicalHistorySymptoms" ("MedicalHistoryId", "SymptomId", "createdAt", "updatedAt")
-VALUES
-(1, 1, NOW(), NOW());
+-- -- Link Medical History with Symptom
+-- INSERT INTO "MedicalHistorySymptoms" ("MedicalHistoryId", "SymptomId", "createdAt", "updatedAt")
+-- VALUES
+-- (1, 1, NOW(), NOW());
 
 -- Sample Payments
 INSERT INTO "Payments" (amount, method, status, "paymentDate", "AppointmentId", "createdAt", "updatedAt")

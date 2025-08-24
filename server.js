@@ -1,3 +1,4 @@
+require('dotenv').config();
 const express = require("express");
 const fs = require("fs");
 const path = require("path");
@@ -17,7 +18,7 @@ async function loadSampleData() {
 }
 
 // Sync DB + insert sample data
-sequelize.sync({ force: true }).then(async () => {
+sequelize.sync({ force: false }).then(async () => {
   console.log(" Database synced");
   await loadSampleData();
   console.log("Sample data inserted");
@@ -58,6 +59,9 @@ app.get("/patient/:id", async (req, res) => {
     res.status(500).json({ error: "Failed to fetch patient" });
   }
 });
+
+const appointmentRouter = require('./routes/appointments')
+app.use("/api/appointments", appointmentRouter)
 
 const PORT = process.env.PORT || 5000;
 app.listen(PORT, () => console.log(`Server running on http://localhost:${PORT}`));

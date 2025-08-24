@@ -20,6 +20,7 @@
   "homepage": "https://github.com/Abhilash-s-organization/health-care-api-server#readme",
   "dependencies": {
     "cors": "^2.8.5",
+    "dotenv": "^17.2.1",
     "express": "^4.19.2",
     "morgan": "^1.10.1",
     "pg": "^8.11.5",
@@ -27,6 +28,6 @@
     "sequelize": "^6.37.1"
   },
   "devDependencies": {
-    "nodemon": "^3.1.0"
+    "nodemon": "^3.1.10"
   }
 }
